@@ -16,6 +16,7 @@ who shape our future.
 - [Project Overview](#project-overview)
 - [Why I Built This](#why-i-built-this)
 - [Website Features](#website-features)
+- [Website Preview](#website-preview)
 - [Development Process](#development-process)
 - [Reflections and Limitations](#reflections-and-limitations)
 - [Future Improvements](#future-improvements)
@@ -70,6 +71,38 @@ The website explores several aspects of educator well-being:
 The website also incorporates educational images,
 external resources, and originally featured video
 recordings presenting educators' perspectives.
+
+
+## Website Preview
+
+The following screenshots showcase the original website
+I developed during high school, preserving its original
+visual design and educational content.
+
+### Understanding Teacher Burnout
+
+![Teacher Burnout Homepage](Homepage%20and%20teacher%20burnout%20introduction.png)
+
+*Figure 1. The website introduces teacher burnout and
+demoralization while connecting visitors with additional
+educational resources.*
+
+### Time Management and Workload
+
+![Time Management Section](Time%20management%20recommendations.png)
+
+*Figure 2. This section explores workload prioritization,
+time management, and maintaining a healthier balance
+between professional responsibilities and personal needs.*
+
+### Supporting First-Year Teachers
+
+![First-Year Teacher Resources](Guidance%20for%20first-year%20educators.png)
+
+*Figure 3. Recommendations for first-year educators,
+emphasizing patience, meaningful student relationships,
+communication, and professional growth.*
+
 
 ## Development Process
 
