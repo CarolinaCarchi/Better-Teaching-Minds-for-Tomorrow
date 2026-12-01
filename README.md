@@ -21,6 +21,7 @@ who shape our future.
 - [Why I Built This](#why-i-built-this)
 - [Website Features](#website-features)
 - [Website Preview](#website-preview)
+- [Video Demonstration](#video-demonstration)
 - [Development Process](#development-process)
 - [Reflections and Limitations](#reflections-and-limitations)
 - [Future Improvements](#future-improvements)
@@ -106,6 +107,16 @@ between professional responsibilities and personal needs.*
 *Figure 3. Recommendations for first-year educators,
 emphasizing patience, meaningful student relationships,
 communication, and professional growth.*
+
+
+## Video Demonstration
+
+This narrated demonstration showcases the website's
+functionality, personal motivation, technical development,
+project limitations, and reflections on my growth as a
+Computer Science student.
+
+[▶ Watch the Full Project Demonstration](https://youtu.be/S2NquFcrfGw)
 
 
 ## Development Process
