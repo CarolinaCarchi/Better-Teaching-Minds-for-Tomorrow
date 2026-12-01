@@ -11,6 +11,10 @@ who shape our future.
 ![CSS3](https://img.shields.io/badge/CSS3-365D40?style=flat&logo=css3&logoColor=white)
 ![Replit](https://img.shields.io/badge/Replit-365D40?style=flat&logo=replit&logoColor=white)
 
+
+[![Visit Live Website](https://img.shields.io/badge/Visit_Live_Website-365D40?style=for-the-badge&logo=github&logoColor=white)](https://carolinacarchi.github.io/Better-Teaching-Minds-for-Tomorrow/)
+
+
 ## Table of Contents
 
 - [Project Overview](#project-overview)
